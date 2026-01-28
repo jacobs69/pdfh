@@ -9,24 +9,8 @@ import {
   Image,
 } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
-import PropertyReport from "./PropertyReport";
-import PaymentTimeline from "./PaymentTimeline";
-
-const { height: screenHeight } = Dimensions.get("window");
-
-import React, { forwardRef } from "react";
-import {
-  View,
-  Text,
-  StyleSheet,
-  StatusBar,
-  ScrollView,
-  Dimensions,
-  Image,
-} from "react-native";
-import { Ionicons } from "@expo/vector-icons";
-import PropertyReport from "./PropertyReport";
-import PaymentTimeline from "./PaymentTimeline";
+import PropertyReport from "./propertyreport";
+import PaymentTimeline from "./paymenttime line";
 
 const { height: screenHeight } = Dimensions.get("window");
 
